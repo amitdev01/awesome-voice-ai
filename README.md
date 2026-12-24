@@ -326,6 +326,8 @@ A curated list of awesome Voice AI resources, tools, and projects.
 - [Fluents](#fluents) - Vertical
 - [Maple](#maple) - Vertical
 - [LLMRTC](#llmrtc) - Tech
+- [TurnTune](#turntune) - Eval
+
 ## Detailed Descriptions
 
 ### <a id='anvevoice'></a>AnveVoice
@@ -4049,6 +4051,16 @@ A curated list of awesome Voice AI resources, tools, and projects.
 **Description:** TypeScript SDK for building real-time voice + vision AI apps over WebRTC (streaming STT→LLM→TTS, server-side VAD + barge-in, provider-agnostic orchestration).
 
 **Website:** [https://github.com/llmrtc/llmrtc](https://github.com/llmrtc/llmrtc)
+
+---
+
+### <a id='turntune'></a>TurnTune
+
+**Category:** Eval
+
+**Description:** Browser-based checks for duplicate bookings after retries and mismatches between Retell call confirmations and calendar records.
+
+**Website:** [https://turntune.kzahiri.workers.dev/booking-checks](https://turntune.kzahiri.workers.dev/booking-checks)
 
 ---
 
